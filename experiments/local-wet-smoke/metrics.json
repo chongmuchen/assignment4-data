@@ -1,0 +1,157 @@
+{
+  "html_wet_comparison": {
+    "same_url_pairs": 16,
+    "same_after_whitespace": 0,
+    "median_wet_characters": 1532.0,
+    "median_resiliparse_characters": 1747.5,
+    "predicted_language_counts": {
+      "zh": 10,
+      "en": 2,
+      "ru": 2,
+      "de": 1,
+      "el": 1
+    }
+  },
+  "sampling": {
+    "seed": 336,
+    "complete_unique_records_scanned": 1691,
+    "english_at_0_7": 351,
+    "documents_per_split": {
+      "negatives": 40,
+      "train-a": 48,
+      "train-b": 48,
+      "heldout": 29
+    },
+    "selection": "restricted compressed prefix; separately shuffle English and non-English pools; select disjoint URLs across the four shards"
+  },
+  "quality_training": {
+    "training_chunks": {
+      "wiki": 205,
+      "cc": 162
+    }
+  },
+  "filter_train": {
+    "read": 96,
+    "kept": 40,
+    "filters": {
+      "empty": {
+        "rejected": 0,
+        "remaining": 96,
+        "share_of_rejections": 0.0
+      },
+      "language": {
+        "rejected": 16,
+        "remaining": 80,
+        "share_of_rejections": 0.2857142857142857
+      },
+      "nsfw": {
+        "rejected": 0,
+        "remaining": 80,
+        "share_of_rejections": 0.0
+      },
+      "toxicity": {
+        "rejected": 0,
+        "remaining": 80,
+        "share_of_rejections": 0.0
+      },
+      "gopher": {
+        "rejected": 8,
+        "remaining": 72,
+        "share_of_rejections": 0.14285714285714285
+      },
+      "quality_classifier": {
+        "rejected": 32,
+        "remaining": 40,
+        "share_of_rejections": 0.5714285714285714
+      }
+    },
+    "masked": {
+      "emails": 46,
+      "ipv4": 0,
+      "phones": 38
+    },
+    "workers": 2,
+    "seconds": 0.4558109159115702
+  },
+  "filter_validation": {
+    "read": 29,
+    "kept": 7,
+    "filters": {
+      "empty": {
+        "rejected": 0,
+        "remaining": 29,
+        "share_of_rejections": 0.0
+      },
+      "language": {
+        "rejected": 5,
+        "remaining": 24,
+        "share_of_rejections": 0.22727272727272727
+      },
+      "nsfw": {
+        "rejected": 0,
+        "remaining": 24,
+        "share_of_rejections": 0.0
+      },
+      "toxicity": {
+        "rejected": 0,
+        "remaining": 24,
+        "share_of_rejections": 0.0
+      },
+      "gopher": {
+        "rejected": 6,
+        "remaining": 18,
+        "share_of_rejections": 0.2727272727272727
+      },
+      "quality_classifier": {
+        "rejected": 11,
+        "remaining": 7,
+        "share_of_rejections": 0.5
+      }
+    },
+    "masked": {
+      "emails": 1,
+      "ipv4": 0,
+      "phones": 6
+    },
+    "workers": 1,
+    "seconds": 0.043922875076532364
+  },
+  "tokenize_train": {
+    "documents": 40,
+    "tokens": 219970,
+    "seconds": 0.12105099996551871
+  },
+  "tokenize_validation": {
+    "documents": 7,
+    "tokens": 11607,
+    "seconds": 0.006828750018030405
+  },
+  "staff_cpu_training": {
+    "device": "cpu",
+    "training_tokens": 768,
+    "evaluation_tokens_per_point": 192,
+    "best_local_validation_loss": 10.82149887084961,
+    "measurements": [
+      {
+        "step": 4,
+        "seconds": 0.2557596249971539,
+        "valid_loss": 10.82149887084961
+      },
+      {
+        "step": 7,
+        "seconds": 0.2889276670757681,
+        "valid_loss": 10.826483726501465
+      },
+      {
+        "step": 10,
+        "seconds": 0.3222097079269588,
+        "valid_loss": 10.823460578918457
+      },
+      {
+        "step": 12,
+        "seconds": 0.3460877500474453,
+        "valid_loss": 10.823814392089844
+      }
+    ]
+  }
+}
