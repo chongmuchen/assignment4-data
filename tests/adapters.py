@@ -54,7 +54,9 @@ def run_classify_quality(text: str) -> tuple[Any, float]:
 
 
 def run_gopher_quality_filter(text: str) -> bool:
-    raise NotImplementedError
+    from cs336_data.quality_rules import passes_gopher_quality
+
+    return passes_gopher_quality(text)
 
 
 def run_exact_line_deduplication(
